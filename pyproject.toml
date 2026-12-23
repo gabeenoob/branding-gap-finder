@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "branding-gap-finder"
+version = "0.2.0"
+description = "Find local businesses with strong reviews but weak digital presence — ranked branding leads with transparent scoring."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gabriel Bahia" }]
+keywords = ["branding", "lead-generation", "local-business", "openstreetmap", "google-places", "mcp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+]
+# Zero runtime dependencies on purpose: the core, the CLI and even the
+# optional MCP server run on the Python standard library alone.
+dependencies = []
+
+[project.scripts]
+branding-gap = "branding_gap.cli:main"
+
+
+[tool.setuptools]
+packages = ["branding_gap"]
