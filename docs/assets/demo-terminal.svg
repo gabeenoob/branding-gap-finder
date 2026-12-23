@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="999" height="474" viewBox="0 0 999 474">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+<text x="16" y="44" fill="#7ee787">$ branding-gap search --segment barbearia --location &quot;Moema, São Paulo&quot;</text>
+<text x="16" y="63" fill="#e6edf3">Branding Gap Finder — barbearia em Moema, São Paulo (provider: demo)</text>
+<text x="16" y="82" fill="#f0b429">Dados FICTÍCIOS de demonstração — nenhum negócio real. Use --provider osm ou google para dados reais.</text>
+<text x="16" y="101" fill="#e6edf3"></text>
+<text x="16" y="120" fill="#e6edf3">4 lead(s), do maior gap de oportunidade para o menor:</text>
+<text x="16" y="139" fill="#e6edf3"></text>
+<text x="16" y="158" fill="#e6edf3"> 1. [ 83/100] Barbearia Navalha de Ouro (fictício)  ·  potencial 60/60 · gap 23/40 · 4,9 (612 aval.)</text>
+<text x="16" y="177" fill="#e6edf3">     site: nenhum</text>
+<text x="16" y="196" fill="#e6edf3">     contato: +55 11 99999-1000  ·  Rua Exemplo, 100 - Moema, São Paulo (endereço fictício)</text>
+<text x="16" y="215" fill="#e6edf3">     por quê: nota excelente (4,9); muitas avaliações (612) — negócio movimentado; sem site próprio cadastrado</text>
+<text x="16" y="234" fill="#e6edf3"> 2. [ 80/100] Barbearia Ponto do Corte (fictício)  ·  potencial 48/60 · gap 32/40 · 4,5 (96 aval.)</text>
+<text x="16" y="253" fill="#e6edf3">     site: nenhum</text>
+<text x="16" y="272" fill="#e6edf3">     contato: +55 11 99999-1004  ·  Rua Exemplo, 248 - Moema, São Paulo (endereço fictício)</text>
+<text x="16" y="291" fill="#e6edf3">     por quê: nota alta (4,5); 96 avaliações; sem site próprio cadastrado</text>
+<text x="16" y="310" fill="#e6edf3"> 3. [ 77/100] Barbearia Rei do Corte (fictício)  ·  potencial 53/60 · gap 24/40 · 4,7 (289 aval.)</text>
+<text x="16" y="329" fill="#e6edf3">     site: linktree (https://linktr.ee/reidocorte.demo)</text>
+<text x="16" y="348" fill="#e6edf3">     contato: +55 11 99999-1002  ·  Rua Exemplo, 174 - Moema, São Paulo (endereço fictício)</text>
+<text x="16" y="367" fill="#e6edf3">     por quê: nota alta (4,7); volume alto de avaliações (289); só Linktree no lugar de um site — presença frágil e genérica</text>
+<text x="16" y="386" fill="#e6edf3"> 4. [ 72/100] Barbearia Studio Corte Fino (fictício)  ·  potencial 57/60 · gap 15/40 · 4,8 (431 aval.)</text>
+<text x="16" y="405" fill="#e6edf3">     site: instagram (https://instagram.com/studiocortefino.demo)</text>
+<text x="16" y="424" fill="#e6edf3">     contato: +55 11 99999-1001  ·  Rua Exemplo, 137 - Moema, São Paulo (endereço fictício)</text>
+<text x="16" y="443" fill="#e6edf3">     por quê: nota excelente (4,8); volume alto de avaliações (431); presença digital só no Instagram, sem site próprio</text>
+</g>
+</svg>
